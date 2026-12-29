@@ -1,0 +1,6 @@
+{
+  "name": "Roamline",
+  "description": "Discover nearby travel sites with Google Maps, live reviews, weather forecasts, and interactive vacation itinerary planning built for fast Cloudflare Pages delivery.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
